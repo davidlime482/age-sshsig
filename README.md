@@ -5,7 +5,7 @@ Python script for encrypting/decrypting and signing/verifying age files/armored 
 
 I'm trying to move people off PGP and after going through the whole thing about security, complexity, ease-of-use, the only thing left of substance from the PGP supporters is that it is more steps to encrypt a file with age and sign it with SSH. 
 
-The only thing worse than PGP is that you need to deal with both .age and .sig files/armored age and ssh signature text rather than one file/armored text which contains both. The only way around this I can see is defining another new format.
+The only thing worse than PGP is that you need to deal with both .age and .sig files/armored age and ssh signature text rather than one file/armored text which contains both. The only way around this I can see is defining another new format. Also currently it exposes the signature even if you aren't an intended recipient. Defining a new format would allow that to be fixed by containing the signature in the encrypted content. 
 
 
 ``` 
