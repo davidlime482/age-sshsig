@@ -1,5 +1,5 @@
 # age-sshsig
-Python script for encrypting/decrypting and signing/verifying age files/armored text signed by SSH at the same time
+Python script for encrypting/decrypting and signing/verifying age files/armored text signed by SSH at the same time. You need Python 3, age and OpenSSH installed to run this. 
 
 # Why this exists 
 
